@@ -51,12 +51,88 @@
 // }
 // console.log(sumOfnum(15));
 
-function concatenate(arr){
-    let str ="";
-    for(let i=0; i<arr.length; i++){
-        str += arr[i]+" ";
-    }
-    return str;
-}
+// function concatenate(arr){
+//     let str ="";
+//     for(let i=0; i<arr.length; i++){
+//         str += arr[i]+" ";
+//     }
+//     return str;
+// }
 
-console.log(concatenate(["Manasa", "B", "S", "is", "good", "girl"]));
+// console.log(concatenate(["Manasa", "B", "S", "is", "good", "girl"]));
+
+
+// {
+//     let a = 5;
+// }
+
+// console.log(a);
+
+// let greet = "hello";
+// function changeGreet() {
+//     let greet = "namaste";
+//     console.log(greet);
+//     function innerGreet() {
+//         console.log(greet);
+//     }
+// }
+// console.log(greet);
+// changeGreet();
+
+
+// let sum = function(a , b){
+//     return a+b;
+// }
+
+// // console.log(sum(2,3));
+
+// sum = function(){
+//     return "hello";
+// }
+
+// function multipleGreet(func, n){
+//     for(let i=1; i<=n; i++){
+//         func();
+//     }
+// }
+// let greet = function(){
+//     console.log("hello");
+// }
+// multipleGreet(greet, 120);
+
+// function oddEvenTest(request){
+//     if(request == "odd"){
+//         return function(n){
+//             console.log(!(n % 2 == 0));
+//         }
+//     }
+//     else if(request == "even"){
+//         return function(n){
+//             console.log(n%2 == 0);
+//         }
+//     }
+// }
+
+// const calculator = {
+//     add : function(a,b){
+//         return a+b;
+//     },
+//     sub : function(a,b){
+//         return a-b;
+//     },
+//     mul : function(a,b){
+//         return a*b;
+//     }
+// };
+
+const calculator = {
+    add(a,b){
+        return a+b;
+    },
+    sub(a,b){
+        return a-b;
+    },
+    mul(a,b){
+        return a*b;
+    }
+};
