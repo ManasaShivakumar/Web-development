@@ -1,11 +1,13 @@
-div{
-    background-color: pink;
-    height: 200px;
-    width: 400px;
+*{
+    background-color: rgb(246, 177, 57);    
 }
-ul{
-    background-color: blue;
+
+input{
+    background-color: aquamarine;
+    color: black;
 }
-li{
-    background-color: greenyellow;
+
+button{
+    background-color: crimson;
+    color: black;
 }
