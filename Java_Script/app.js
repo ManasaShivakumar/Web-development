@@ -89,32 +89,32 @@
 // }
 
 
-// let day = 5;
-// switch(day){
-//     case 1:
-//         console.log("Monday");
-//         break;
-//     case 2:
-//         console.log("Tuesday");
-//         break;
-//     case 3:
-//         console.log("Wednesday");
-//         break;
-//     case 4:
-//         console.log("Thursday");
-//         break;
-//     case 5:
-//         console.log("Friday");
-//         break;
-//     case 6:
-//         console.log("Saturday");
-//         break;
-//     case 7:
-//         console.log("Sunday");
-//         break;
-//     default:
-//         console.log("Please enter number between 1 to 7");
-// }
+let day = 3;
+switch(day){
+    case 1:
+        console.log("Monday");
+        break;
+    case 2:
+        console.log("Tuesday");
+        break;
+    case 3:
+        console.log("Wednesday");
+        break;
+    case 4:
+        console.log("Thursday");
+        break;
+    case 5:
+        console.log("Friday");
+        break;
+    case 6:
+        console.log("Saturday");
+        break;
+    case 7:
+        console.log("Sunday");
+        break;
+    default:
+        console.log("Please enter number between 1 to 7");
+}
 
 //alert("something went wrong!");
 
@@ -122,6 +122,6 @@
 
 // console.warn("DANGER");
 
-let name = prompt("Enter your name");
-let msg = "Welcome "+name+" !";
-alert(msg);
+// let name = prompt("Enter your name");
+// let msg = "Welcome "+name+" !";
+// alert(msg);
